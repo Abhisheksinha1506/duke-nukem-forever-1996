@@ -1,0 +1,5 @@
+platformer
+action
+shooter
+duke-nukem
+side-scroller
