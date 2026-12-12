@@ -1,5 +1,7 @@
 # Duke Nukem Forever (1996) — Tribute
 
+![Concept art: Side-scrolling mayhem: the hero leaps between jungle girders, shotgun blazing at a robot walker and turret.](docs/concept-art.svg)
+
 ## Overview
 
 Before Duke Nukem Forever became the famous 3D first-person
