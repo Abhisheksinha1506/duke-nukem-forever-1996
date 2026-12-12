@@ -1,5 +1,4 @@
 'use strict';
-// Duke Nukem Forever (1996 side-scroller) tribute — platformer sim.
 const SIM = (() => {
   const D = DATA, V = D.VIEW;
   const rand = (a, b) => a + Math.random() * (b - a);

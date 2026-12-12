@@ -1,5 +1,4 @@
 'use strict';
-// Duke Nukem Forever 1996 tribute — side-scroller renderer.
 const RENDER = (() => {
   const D = DATA, V = D.VIEW;
   let ctx;

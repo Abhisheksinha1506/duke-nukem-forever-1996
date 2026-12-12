@@ -7,4 +7,4 @@ Side-scrolling run-and-gun platformer:
 - Armor absorbs damage before health
 - Walkers/heavies patrol and chase; turrets fire aimed 3-round bursts
 - Pickups: medkit, armor, ammo; falling costs health + respawn
-- 3 episodes (jungle road, fortress, nukem hq) — reach each EXIT
+- 3 episodes (jungle road, fortress, gunner hq) — reach each EXIT

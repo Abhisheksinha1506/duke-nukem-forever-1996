@@ -1,5 +1,8 @@
-platformer
 action
+platformer
 shooter
-duke-nukem
 side-scroller
+fan-game
+browser-game
+html5-canvas
+javascript

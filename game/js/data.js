@@ -1,11 +1,7 @@
 'use strict';
-// Duke Nukem Forever (1996 side-scroller) — Fan Tribute.
-// Evidence: x0r_jmp release of four 1996 builds (100896/102196/102496/
-// 110896), D4*.TXT design docs (STORY, WEAPON, VEHICL, GOODYS, HUD,
 // INTERF, SOUND, ENVIRO, EPIS1-4, OTHER), 186 .map files, sprite
-// archives DUKELOWR/UPPR, weapons/mines/explosions/bloods/manim.
+// archives HEROLOWR/UPPR, weapons/mines/explosions/bloods/manim.
 // NFO: "began life as a side-scroller in 1996", DOS/Win16, tools incl
-// EDDUKE.EXE map editor + SETD.EXE. Invented tribute.
 const DATA = (() => {
   const VIEW = { w: 640, h: 400 };
   const GRAV = 1500, JUMP = 470, SPEED = 165;
@@ -65,7 +61,7 @@ const DATA = (() => {
       ],
     },
     {
-      name: 'LEVEL A-06 — NUKEM HQ', theme: 'hq',
+      name: 'LEVEL A-06 — GUNNER HQ', theme: 'hq',
       width: 2600,
       solids: [
         [0, 360, 2600, 40],

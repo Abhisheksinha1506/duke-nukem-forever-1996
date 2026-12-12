@@ -1,36 +1,22 @@
-# Duke Nukem Forever (1996) — Tribute
+# Exit Door Gunner
 
 ![Concept art: Side-scrolling mayhem: the hero leaps between jungle girders, shotgun blazing at a robot walker and turret.](docs/concept-art.svg)
 
-## Overview
+Side-scrolling run-and-gun through three episodes. Fight to the exit door.
 
-Before Duke Nukem Forever became the famous 3D first-person
-shooter, it began life as a 2D side-scrolling run-and-gun
-platformer in 1996. The preservation group x0r_jmp released four
-dated builds from that era — 100896 (September 10), 102196,
-102496, and 110896 — together with roughly 186 level maps, sprite
-archives, animation data, sound archives, and the period's
-development tools including the EDDUKE map editor and SETD. The
-executables are DOS and 16-bit Windows binaries, patched to run
-under DOSBox Staging and OTVDM on modern systems, and the earliest
-build preserves a full set of internal D4*.TXT design notes covering
-story, weapons, vehicles, goodies, HUD, interface, sound,
-environments, and four planned episodes.
+> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
-This project is a fan tribute that rebuilds the side-scrolling
-loop as an original, self-contained HTML5 platformer. The original
-game data is not distributed; every mechanic, enemy, and level
-below is invented around the documented evidence.
+**Play it:** https://exit-door-gunner.vercel.app
 
 ## Features
 
-- **Three episodes** — jungle road, fortress, and nukem hq, each
+- **Three episodes** — jungle road, fortress, and gunner hq, each
   ending at a glowing EXIT door; completing all three wins the game.
 - **Run-and-gun platforming** — run, jump across platforms, and
   shoot in eight directions with the mouse.
 - **Three weapons** — pistol (unlimited), shotgun (five-pellet
   spread), and chaingun, cycled with Q.
-- **Duke-style defense** — armor absorbs damage before health,
+- **action-hero defense** — armor absorbs damage before health,
   shown as separate HP and armor bars.
 - **Three enemy types** — walkers and heavies that patrol and
   chase, plus turrets that fire aimed three-round bursts when the
@@ -62,8 +48,7 @@ and a lethal death path.
 
 Episode 1 (the jungle road) teaches movement and shooting with
 walkers and one turret. Episode 2 (the fortress) adds heavies and
-denser turret coverage across taller platforms. Episode 3 (nukem
-hq) combines everything across the longest level. Turrets sit on
+denser turret coverage across taller platforms. Episode 3 (gunner hq) combines everything across the longest level. Turrets sit on
 pillars and platforms — some require a jump shot, rewarding the
 platforming the genre demands. Weapon ammo is limited for the
 shotgun and chaingun, so pickups matter on the longer episodes.
@@ -82,37 +67,10 @@ docs/               — build plan, known issues, playtest notes
 wiki/               — design documentation pages
 ```
 
-## Roadmap / Known Issues
-
-Known gaps: the original is a DOS/Win16 sprite game — this tribute
-uses canvas vector art. Vehicles (the D4VEHICL.TXT design note),
-the full four-episode plan, and the HUD/interface specs survive
-only as filenames and are not reproduced. Level layouts are
-invented; only the episode count and map naming conventions are
-evidenced. Future work could add a fourth episode, drivable
-vehicles, destructible consoles (the CONSOLES.Z00 archive hints at
-them), and the D4GOODYS pickup variety.
-
-## Background
-
-Duke Nukem Forever's 1996 side-scroller incarnation is one of the
-most fascinating what-ifs in Duke Nukem history — the franchise's
-mascot reimagined as a platformer years before the 3D shooter that
-shipped. The preserved builds, tools, and design notes make this
-release a rare complete snapshot of a game's pre-pivot state.
-
 ## Credits
 
-Fan tribute created by the game-factory pipeline. Duke Nukem,
-Duke Nukem Forever, and all related marks remain the property of
-their respective owners. No original assets are distributed.
-
-## Disclaimer
-
-This is an unofficial fan-made tribute for preservation and
-educational purposes. It is not affiliated with 3D Realms or its
-licensees. All trademarks belong to their owners.
+- Code, art and text in this repository: the project author, with AI assistance.
 
 ## License
 
-MIT License — see LICENSE.
+MIT, see [LICENSE](LICENSE). It covers this project's own code, art and text.
